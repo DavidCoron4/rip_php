@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rest In Peace</title>
+    <link rel="icon" href="imagenes/Logo_RIP.jfif">
+    <link rel="stylesheet" href="css/estilo.css?v=2">
+    <link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <span>Rest In Peace</span>
+        <nav class="nav_links">
+            <a href="index.php">Volver al inicio</a>
+        </nav>
+
+    </header>
+
+    <main class="tarjeta">
+
+        <header class="encabezado">
+            <h1>Rest In Peace</h1>            
+        </header>
+
+        <section class="seccion-bio">
+            <p>Bienvenido, somos RIP la tienda que viste a los muertos y los hace ver vivos</p>
+            <img src="imagenes/Logo_RIP.jfif" alt="logo de la tienda" width="250" class="logo">
+        </section>
+        
+        <h2>Iniciar Sesion</h2>
+        
+        <form action="php/validar.php" id="formulario_login" class="formulario" method="post">
+            <label for="login_correo">Ingresa el correo electronico</label>
+            <input type="email" name="login_correo" id="login_correo" required placeholder="Correo registrado">
+            <br><br>
+
+            <label for="login_password">Ingresa tu contraseña</label>
+            <input type="password" name="login_password" id="login_password" required placeholder="Contraseña">
+            <br><br>
+
+            <button class="button"  type="submit">Ingresar</button>
+         
+        </form>
+    </main>
+
+
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REST in PEACE — Página Principal</title>
+  <link rel="icon" href="imagenes/Logo_RIP.jfif">
+  <link rel="stylesheet" href="css/Productos.css">
+  <!-- Font Awesome para los íconos (usuario y carrito) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <!-- Izquierda: Logo -->
+    <div class="navbar-logo">
+      <a href="index.php" class="logo-box">
+        REST<span> in </span>PEACE
+      </a>
+    </div>
+
+    <!-- Centro: Menú de Navegación -->
+    <nav class="navbar-menu">
+      <a href="Productos.html" class="nav-link dim">Productos</a>
+      <a href="#contacto" class="nav-link">Contacto</a>
+      <a href="#nosotros" class="nav-link">Sobre Nosotros</a>
+    </nav>
+
+    <!-- Derecha: Usuario y Carrito --> 
+    <div class="navbar-actions">
+      <button id="abrir_carrito-_btn" class="carrito-icon-btn">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span id="contador-carrito">0</span>
+      </button>
+      <!-- Enlace corregido para que mande al Login (index.html) -->
+      <a href="login.html" class="user-account">
+        <i class="fa-regular fa-circle-user"></i>
+        <span>Iniciar sesión</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Contenido principal de la página -->
+  <main class="main-content">
+    <h1>Bienvenido a nuestra tienda</h1>
+    <p>Explora nuestros productos y encuentra lo que necesitas.</p>
+  </main>
+
+  <div id="carrito_panel" class="carrito-panel">
+    <div class="carrito_header">
+      <h3><i class="fa-solid fa-cart-shopping"></i> Tu Cripta  (Carrito)</h3>
+      <button id="cerrar_carrito">&times;</button>
+    </div>
+    <div id="carrito_items" class="carrito-items">
+        <p class="carrito_vacio">El carrito esta vacio por ahora</p>
+    </div>
+    <div class="carrito-footer">
+        <div class="carrito-total">
+            <span>Total:</span>
+            <span id="total_precio">$0.00 MXN</span>
+        </div>
+        <button id="btn_comprar" class="btn-comprar">Finalizar Compra</button>
+    </div>
+  </div>
+  <script src="js/carrito.js"></script>
+
+</body>
+</html>

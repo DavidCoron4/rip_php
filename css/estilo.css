@@ -1,0 +1,190 @@
+body {
+    font-family: 'Grenze Gotisch', 'Old English Text MT', serif;
+    color: #ffffff;
+    line-height: 1.4;
+    margin: 0;
+    padding: 0;
+    background-color: #0b0b0b;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(../imagenes/Background\ RIP.jfif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(8px);
+    z-index: -1;
+    opacity: 0.4;
+}
+
+.navbar {
+    width: 100%;
+    background-color: #121212;
+    border-bottom: 1px solid #333333;
+    padding: 12px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.navbar span {
+    font-size: 1.3rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.nav_links {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.tarjeta {
+    max-width: 480px;
+    width: calc(100% - 20px);
+    margin: auto;
+    background-color: #121212;
+    color: #ffffff;
+    padding: 20px 25px;
+    border-radius: 12px;
+    border: 1px solid #333333;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+    box-sizing: border-box;
+}
+
+.encabezado {
+    text-align: center;
+    border-bottom: 1px solid #333333;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+}
+
+.encabezado h1, h1, h2, h3, h4, h5, h6 {
+    font-family: 'Grenze Gotisch', 'Old English Text MT', serif;
+    color: #ffffff;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+.encabezado h1 {
+    font-size: 1.8rem;
+    text-transform: uppercase;
+}
+
+.seccion-bio {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.seccion-bio p {
+    font-size: 0.95rem;
+    color: #b0b0b0;
+    margin-bottom: 10px;
+}
+
+.logo {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 2px solid #555555;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.titulo-login {
+    text-align: center;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.formulario {
+    display: block;
+    text-align: left;
+    margin-bottom: 5px;
+}
+
+.formulario label {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 0.9rem;
+    color: #cccccc;
+}
+
+.formulario input[type="email"],
+.formulario input[type="password"] {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #333333;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 0.95rem;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+    transition: border-color 0.2s;
+}
+
+.formulario input:focus {
+    outline: none;
+    border-color: #ffffff;
+}
+
+.button {
+    width: 100%;
+    cursor: pointer;
+    font-family: 'Grenze Gotisch', serif;
+    font-size: 1.1rem;
+    background-color: #ffffff;
+    color: #000000;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background-color 0.2s, transform 0.1s;
+    margin-top: 5px;
+}
+
+.button:hover {
+    background-color: #cccccc;
+}
+
+.button:active {
+    transform: scale(0.98);
+}
+
+.btn-link {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #1f1f1f;
+    color: #ffffff;
+    text-decoration: none;
+    border: 1px solid #ffffff;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-link:hover {
+    background-color: #ffffff;
+    color: #111111;
+}
+
+.btn-link:active {
+    transform: scale(0.98);
+}
